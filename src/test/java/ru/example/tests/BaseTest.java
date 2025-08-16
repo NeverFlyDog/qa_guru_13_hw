@@ -1,4 +1,4 @@
-package ru.example;
+package ru.example.tests;
 
 import com.codeborne.selenide.Configuration;
 import com.codeborne.selenide.Selenide;

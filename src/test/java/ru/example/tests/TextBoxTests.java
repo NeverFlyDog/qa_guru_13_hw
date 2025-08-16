@@ -1,4 +1,4 @@
-package ru.example;
+package ru.example.tests;
 
 import io.qameta.allure.Epic;
 import io.qameta.allure.Feature;
